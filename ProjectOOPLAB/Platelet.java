@@ -1,0 +1,6 @@
+public class Platelet extends DonationProcess {
+    @Override
+    public boolean checkEligibility(int daysSinceLastDonation) {
+        return daysSinceLastDonation >= 14;
+    }
+}

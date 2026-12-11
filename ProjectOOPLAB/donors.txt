@@ -1,0 +1,24 @@
+Afridi,Mirpur 1,01711223344,18,A+,120
+Ahona,Mirpur 1,01555667788,21,O+,100
+Sadia,Mirpur 1,01622334455,24,B+,15
+Shakib,Mirpur 10,01833445566,29,O-,95
+Nusrat,Mirpur 10,01944556677,26,AB+,0
+Tamim,Mirpur 2,01355667788,35,A-,180
+Rahim,Dhanmondi,01822334455,32,A-,25
+Mitu,Dhanmondi,01766778899,27,O+,140
+Farhan,Dhanmondi,01577889900,45,B-,89
+Siam,Uttara,01933445566,28,B+,105
+Rafi,Uttara,01688990011,19,O-,14
+Tania,Uttara,01799001122,38,AB-,210
+Abdur Rahman,Kalabagan,01641968351,42,B-,110
+Kanon,Gulshan,01366778899,30,O-,0
+Jannat,Gulshan,01811002233,33,A+,0
+Tanvir,Banani,01888990011,35,AB-,30
+Mehedi,Banani,01722003344,55,O+,0
+Sumaiya,Mohammadpur,01533004455,23,A+,10
+Hasan,Mohammadpur,01955006677,60,B+,160
+Nadia,Badda,01666007788,22,AB+,45
+Rashed,Badda,01877008899,48,O-,130
+Faria,Rampura,01388009900,20,A-,75
+Imran,Motijheel,01744005566,50,B-,200
+Zarin,Bashundhara,01966007788,31,AB-,13
